@@ -1,6 +1,6 @@
 ## Project Setup
 
-1. Fork this GitHub repository to create your own working version: https://github.com/Code-the-Dream-School/ctd-react-canary
+1. Fork [this GitHub repository](https://github.com/Code-the-Dream-School/ctd-react-canary) to create your own working version
 2. After completing the steps, you should be directed to your forked GitHub repository
 3. Click the "Code" button and copy the URL for your repository
 4. Clone this repository so that the code is available on your local machine:
