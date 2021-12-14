@@ -29,7 +29,7 @@ The class components in the current version are `NumberGuessingGame` and `GuessC
 If you want to attempt this on your own without a step by step walkthrough first then leave the section below collapsed.
 
 ## Step by Step
-<details open>
+<details>
 <summary>Click the arrow to expand this section and see step by step instructions to convert to function components with hooks.</summary>
 <h2> Convert <code>GuessControl</code> </h2>
 <ul>
