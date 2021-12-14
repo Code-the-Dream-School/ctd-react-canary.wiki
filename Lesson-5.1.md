@@ -37,7 +37,7 @@ How do we fix this so that our list items appear in a more logical order? There 
 ### Sort by Airtable field
 - [ ] Open `TodoContainer.js`
 - [ ] Locate the same fetch URL from the previous section
-- [ ] At the end of the URL, append the following query parameters (don't forget the & delimeter):
+- [ ] At the end of the URL, append the following query parameters (don't forget the `&` delimeter):
      - [ ] `sort[0][field]` with value `Title`
      - [ ] `sort[0][direction]` with value "asc" (short for ascending which means low-to-high or A-to-Z)
 - [ ] View your application in browser
