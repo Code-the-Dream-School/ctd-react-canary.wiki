@@ -1,4 +1,4 @@
-🏗️ Work in Progress...
+     🏗️ Work in Progress...
 
 This lesson will teach you the following:
 * Airtable
@@ -15,34 +15,34 @@ This lesson will teach you the following:
 6. Add one or more todo items to the table
 ### Create Environment File
 1. Open code editor
-2. Create a new file named .env.local in the root directory
-> dotenv files use the syntax VARIABLE=value (See official rules)
+2. Create a new file named `.env.local` in the root directory
+> `dotenv` files use the syntax `VARIABLE=value` (See official rules)
 
 ### Generate Airtable API Key
 1. Navigate to https://airtable.com/account
 2. Click "Generate API Key"
 3. Copy the key from the input field
-4. Open .env.local
-5. Create a new variable named REACT_APP_AIRTABLE_API_KEY
+4. Open `.env.local`
+5. Create a new variable named `REACT_APP_AIRTABLE_API_KEY`
 6. Paste the key as its value
 ### Connect to Airtable API
 1. Click "Help" button
 2. Click "API Documentation" link
 3. Copy the "Base ID"
-4. Open .env.local
-5. Create a new variable named REACT_APP_AIRTABLE_BASE_ID
+4. Open `.env.local`
+5. Create a new variable named `REACT_APP_AIRTABLE_BASE_ID`
 6. Paste the ID as its value
 ### Fetch Data from Airtable
-- [ ] Open src/App.js
-- [ ] Inside the first useEffect hook, replace the placeholder Promise with the following...
+- [ ] Open `src/App.js`
+- [ ] Inside the first `useEffect` hook, replace the placeholder `Promise` with the following...
 - [ ] Using the Fetch API, create a "GET" request and pass the necessary arguments:
-     - url: the url of your request (in this case, "https://api.airtable.com/v0/{BASE_ID}/Default" where {BASE_ID} is replaced with the corresponding environment variable)
+     - url: the url of your request (in this case, "https://api.airtable.com/v0/{BASE_ID}/Default" where `{BASE_ID}` is replaced with the corresponding environment variable)
      - options: the object of additional request options
-- [ ] In the fetch options object, add the property headers as an object with the following property:
-     - Authorization: the token to authorize the request (in this case "Bearer {API_KEY}" where {API_KEY} is replaced with the corresponding environment variable)
-- [ ] Chain a then method to your fetch call and pass it a function that returns the response JSON data
-- [ ] Update the TODO_LIST_FETCH_SUCCESS action payload to reference the new result format (hint: result.records)
-- [ ] Open src/TodoListItem.js
-- [ ] Update the todo item title to reference the new object format (hint: todo.fields.Title)
+- [ ] In the `fetch` options object, add the property `headers` as an object with the following property:
+     - Authorization: the token to authorize the request (in this case "Bearer {API_KEY}" where `{API_KEY}` is replaced with the corresponding environment variable)
+- [ ] Chain a `then` method to your fetch call and pass it a function that returns the response JSON data
+- [ ] Update the `TODO_LIST_FETCH_SUCCESS` action payload to reference the new result format (hint: `result.records`)
+- [ ] Open `src/TodoListItem.js`
+- [ ] Update the todo item title to reference the new object format (hint: `todo.fields.Title`)
 ### Write Data to Airtable
 Coming soon...
