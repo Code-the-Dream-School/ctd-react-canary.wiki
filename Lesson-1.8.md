@@ -41,7 +41,7 @@ This lesson will teach you the following:
 - [ ] In the `fetch` options object, add the property `headers` as an object with the following property:
      - Authorization: the token to authorize the request (in this case "Bearer {API_KEY}" where `{API_KEY}` is replaced with the corresponding environment variable)
 - [ ] Chain a `then` method to your fetch call and pass it a function that returns the response JSON data
-- [ ] Update the `TODO_LIST_FETCH_SUCCESS` action payload to reference the new result format (hint: `result.records`)
+- [ ] Update the `setToDoList` call to reference the new result format (hint: `result.records`)
 - [ ] Open `src/TodoListItem.js`
 - [ ] Update the todo item title to reference the new object format (hint: `todo.fields.Title`)
 ### Write Data to Airtable
