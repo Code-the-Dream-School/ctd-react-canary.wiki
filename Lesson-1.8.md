@@ -36,7 +36,7 @@ This lesson will teach you the following:
 - [ ] Open `src/App.js`
 - [ ] Inside the first `useEffect` hook, replace the placeholder `Promise` with the following...
 - [ ] Using the Fetch API, create a "GET" request and pass the necessary arguments:
-     - url: the url of your request (in this case, "https://api.airtable.com/v0/{BASE_ID}/Default" where `{BASE_ID}` is replaced with the corresponding environment variable)
+     - url: the url of your request (in this case, `https://api.airtable.com/v0/${process.env.REACT_APP_AIRTABLE_BASE_ID}/Default` note that we need to use `process.env...` to get env variables and remember that you need to use back-ticks and a dollar sign to do string formatting (see [Using Fetch - Web APIs | MDN (Supplying request options section)](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) for a reminder if needed)
      - options: the object of additional request options
 - [ ] In the `fetch` options object, add the property `headers` as an object with the following property:
      - Authorization: the token to authorize the request (in this case "Bearer {API_KEY}" where `{API_KEY}` is replaced with the corresponding environment variable)
